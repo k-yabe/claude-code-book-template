@@ -1,12 +1,12 @@
 {
-  "ranAt": "2026-12-18T01:53:39.073825+00:00",
+  "ranAt": "2026-12-19T01:50:02.578551+00:00",
   "anthropicKeySet": true,
   "openaiKeySet": true,
   "sources": 68,
   "phase": "start",
-  "fetched_items": 18,
+  "fetched_items": 17,
   "summarizer": "anthropic_haiku",
-  "final_items": 18,
+  "final_items": 17,
   "competitor_items": 0,
   "x_highlights": 0,
   "audio": {
@@ -14,9 +14,9 @@
     "azureKeySet": false,
     "elevenKeySet": false,
     "openaiKeySet": true,
-    "scriptChars": 2273,
+    "scriptChars": 1600,
     "scriptSource": "claude",
-    "mp3Bytes": 1434572
+    "mp3Bytes": 1033004
   },
-  "durationSec": 293.9
+  "durationSec": 227.6
 }
