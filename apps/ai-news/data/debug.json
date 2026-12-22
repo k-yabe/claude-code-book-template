@@ -1,22 +1,23 @@
 {
-  "ranAt": "2026-12-21T01:46:18.148429+00:00",
+  "ranAt": "2026-12-22T03:38:54.226485+00:00",
   "anthropicKeySet": true,
   "openaiKeySet": true,
   "sources": 68,
   "phase": "start",
-  "fetched_items": 26,
-  "summarizer": "anthropic_haiku",
-  "final_items": 26,
-  "competitor_items": 0,
-  "x_highlights": 0,
+  "fetched_items": 23,
+  "summarizer": "fallback",
+  "anthropicError": "tool_use returned empty / JSON parse failed: None (raw len=0)",
+  "final_items": 23,
+  "competitor_items": 1,
+  "x_highlights": 3,
   "audio": {
     "googleKeySet": true,
     "azureKeySet": false,
     "elevenKeySet": false,
     "openaiKeySet": true,
-    "scriptChars": 2267,
-    "scriptSource": "claude",
-    "mp3Bytes": 1504460
+    "scriptChars": 1712,
+    "scriptSource": "template_fallback",
+    "mp3Bytes": 1055084
   },
-  "durationSec": 330.2
+  "durationSec": 321.4
 }
